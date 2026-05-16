@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>定点ライブラリ</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="lockScreen" class="lock-screen">
+      <form id="passForm" class="lock-panel">
+        <p class="eyebrow">VALORANT LINEUP LIBRARY</p>
+        <h1>定点ライブラリ</h1>
+        <p class="lock-copy">共有されたパスワードを入力してください。</p>
+        <div class="pass-row">
+          <input id="passInput" type="password" placeholder="パスワード">
+          <button type="submit">入る</button>
+        </div>
+        <p id="passError" class="error-text"></p>
+      </form>
+    </div>
+
+    <main id="app" class="app hidden">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">LINEUP LIBRARY</p>
+          <h1>定点ライブラリ</h1>
+        </div>
+        <div class="stats">
+          <span id="totalCount">0 件</span>
+          <button id="logoutButton" type="button" class="ghost-button">ロック</button>
+        </div>
+      </header>
+
+      <section class="hero-grid">
+        <aside class="filters">
+          <label>
+            検索
+            <input id="searchInput" type="search" placeholder="例: アセント ソーヴァ A">
+          </label>
+
+          <label>
+            MAP
+            <select id="mapFilter"></select>
+          </label>
+
+          <div class="field">
+            <span>エージェント</span>
+            <button id="agentPickerButton" type="button" class="picker-button">
+              <span id="agentPickerIcon" class="picker-icon"></span>
+              <span id="agentPickerLabel">すべて</span>
+            </button>
+            <div id="agentQuickGrid" class="agent-quick-grid" aria-label="エージェントをすばやく選択"></div>
+          </div>
+
+          <div class="field">
+            <span>スキル</span>
+            <button id="skillPickerButton" type="button" class="picker-button">
+              <span id="skillPickerIcon" class="picker-icon"></span>
+              <span id="skillPickerLabel">すべて</span>
+            </button>
+          </div>
+
+          <div class="segmented" aria-label="攻守">
+            <button class="active" data-side="">すべて</button>
+            <button data-side="attack">攻め</button>
+            <button data-side="defense">守り</button>
+            <button data-side="both">共通</button>
+          </div>
+
+          <label class="check-row">
+            <input id="verifiedFilter" type="checkbox">
+            検証済みのみ
+          </label>
+        </aside>
+
+        <section class="content">
+          <div class="map-strip" id="mapStrip"></div>
+          <div class="result-head">
+            <div>
+              <h2>定点一覧</h2>
+              <p id="resultSummary">条件を選ぶと絞り込まれます。</p>
+            </div>
+            <select id="sortSelect" aria-label="並び替え">
+              <option value="newest">新しい順</option>
+              <option value="rating">おすすめ順</option>
+              <option value="verified">検証済み優先</option>
+            </select>
+          </div>
+          <div class="quick-filters" aria-label="カテゴリフィルター">
+            <div id="sideQuickFilters" class="quick-row"></div>
+            <div id="categoryQuickFilters" class="quick-row"></div>
+            <div id="purposeQuickFilters" class="quick-row"></div>
+          </div>
+          <div id="cards" class="cards"></div>
+          <p id="emptyMessage" class="empty hidden">該当する定点がありません。</p>
+        </section>
+      </section>
+
+      <dialog id="detailDialog" class="detail-dialog">
+        <button id="closeDialog" class="close-button" type="button" aria-label="閉じる">×</button>
+        <div id="detailBody"></div>
+      </dialog>
+
+      <dialog id="agentDialog" class="agent-dialog">
+        <div class="agent-dialog-head">
+          <div>
+            <p id="pickerEyebrow" class="eyebrow">AGENT SELECT</p>
+            <h2 id="pickerTitle">エージェント選択</h2>
+          </div>
+          <button id="backPicker" class="ghost-button hidden" type="button">戻る</button>
+          <button id="closeAgentDialog" class="close-button static" type="button" aria-label="閉じる">×</button>
+        </div>
+        <div id="pickerGrid" class="agent-grid"></div>
+      </dialog>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

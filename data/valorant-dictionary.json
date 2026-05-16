@@ -1,0 +1,3158 @@
+{
+  "generatedAt": "2026-05-14T08:50:08.103Z",
+  "sources": [
+    "https://valorant-api.com/v1/agents?language=en-US&isPlayableCharacter=true",
+    "https://valorant-api.com/v1/maps?language=en-US"
+  ],
+  "agents": [
+    {
+      "id": "0e38b510-41a8-5780-5e8f-568b2a4f2d6c",
+      "name": "Iso",
+      "label": "アイソ",
+      "slug": "iso",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/iso/icon.png",
+      "aliases": [
+        "iso",
+        "アイソ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Undercut",
+          "label": "アンダーカット",
+          "slug": "undercut",
+          "icon": "assets/valorant/agents/iso/skills/undercut.png",
+          "aliases": [
+            "undercut",
+            "アンダーカット",
+            "アンダカット"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Kill Contract",
+          "label": "キルコントラクト",
+          "slug": "kill-contract",
+          "icon": "assets/valorant/agents/iso/skills/kill-contract.png",
+          "aliases": [
+            "kill contract",
+            "キルコントラクト"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Double Tap",
+          "label": "ダブルタップ",
+          "slug": "double-tap",
+          "icon": "assets/valorant/agents/iso/skills/double-tap.png",
+          "aliases": [
+            "double tap",
+            "ダブルタップ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Contingency",
+          "label": "コンティンジェンシー",
+          "slug": "contingency",
+          "icon": "assets/valorant/agents/iso/skills/contingency.png",
+          "aliases": [
+            "contingency",
+            "コンティンジェンシー",
+            "コンティンジェンシ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41fb69c1-4189-7b37-f117-bcaf1e96f1bf",
+      "name": "Astra",
+      "label": "アストラ",
+      "slug": "astra",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/astra/icon.png",
+      "aliases": [
+        "astra",
+        "アストラ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Nova Pulse",
+          "label": "ノヴァパルス",
+          "slug": "nova-pulse",
+          "icon": "assets/valorant/agents/astra/skills/nova-pulse.png",
+          "aliases": [
+            "nova pulse",
+            "ノヴァパルス"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Nebula  / Dissipate",
+          "label": "ネビュラ / ディシペイト",
+          "slug": "nebula-dissipate",
+          "icon": "assets/valorant/agents/astra/skills/nebula-dissipate.png",
+          "aliases": [
+            "nebula  / dissipate",
+            "ネビュラ / ディシペイト"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Gravity Well",
+          "label": "グラビティウェル",
+          "slug": "gravity-well",
+          "icon": "assets/valorant/agents/astra/skills/gravity-well.png",
+          "aliases": [
+            "gravity well",
+            "グラビティウェル"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Astral Form / Cosmic Divide",
+          "label": "アストラルフォーム / コズミックディバイド",
+          "slug": "astral-form-cosmic-divide",
+          "icon": "assets/valorant/agents/astra/skills/astral-form-cosmic-divide.png",
+          "aliases": [
+            "astral form / cosmic divide",
+            "アストラルフォーム / コズミックディバイド",
+            "アストラルフォム / コズミックディバイド"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efba5359-4016-a1e5-7626-b1ae76895940",
+      "name": "Vyse",
+      "label": "ヴァイス",
+      "slug": "vyse",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/vyse/icon.png",
+      "aliases": [
+        "vyse",
+        "ヴァイス"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Shear",
+          "label": "シアー",
+          "slug": "shear",
+          "icon": "assets/valorant/agents/vyse/skills/shear.png",
+          "aliases": [
+            "shear",
+            "シアー",
+            "シア"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Arc Rose",
+          "label": "アークローズ",
+          "slug": "arc-rose",
+          "icon": "assets/valorant/agents/vyse/skills/arc-rose.png",
+          "aliases": [
+            "arc rose",
+            "アークローズ",
+            "アクロズ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Razorvine",
+          "label": "レイザーヴァイン",
+          "slug": "razorvine",
+          "icon": "assets/valorant/agents/vyse/skills/razorvine.png",
+          "aliases": [
+            "razorvine",
+            "レイザーヴァイン",
+            "レイザヴァイン"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Steel Garden",
+          "label": "スティールガーデン",
+          "slug": "steel-garden",
+          "icon": "assets/valorant/agents/vyse/skills/steel-garden.png",
+          "aliases": [
+            "steel garden",
+            "スティールガーデン",
+            "スティルガデン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "707eab51-4836-f488-046a-cda6bf494859",
+      "name": "Viper",
+      "label": "ヴァイパー",
+      "slug": "viper",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/viper/icon.png",
+      "aliases": [
+        "viper",
+        "ヴァイパー",
+        "ヴァイパ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Poison Cloud",
+          "label": "ポイズンクラウド",
+          "slug": "poison-cloud",
+          "icon": "assets/valorant/agents/viper/skills/poison-cloud.png",
+          "aliases": [
+            "poison cloud",
+            "ポイズンクラウド"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Toxic Screen",
+          "label": "トキシックスクリーン",
+          "slug": "toxic-screen",
+          "icon": "assets/valorant/agents/viper/skills/toxic-screen.png",
+          "aliases": [
+            "toxic screen",
+            "トキシックスクリーン",
+            "トキシックスクリン"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Snake Bite",
+          "label": "スネークバイト",
+          "slug": "snake-bite",
+          "icon": "assets/valorant/agents/viper/skills/snake-bite.png",
+          "aliases": [
+            "snake bite",
+            "スネークバイト",
+            "スネクバイト"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Viper's Pit",
+          "label": "ヴァイパーズピット",
+          "slug": "viper-s-pit",
+          "icon": "assets/valorant/agents/viper/skills/viper-s-pit.png",
+          "aliases": [
+            "viper's pit",
+            "ヴァイパーズピット",
+            "ヴァイパズピット"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df1cb487-4902-002e-5c17-d28e83e78588",
+      "name": "Waylay",
+      "label": "ウェイレイ",
+      "slug": "waylay",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/waylay/icon.png",
+      "aliases": [
+        "waylay",
+        "ウェイレイ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability2",
+          "name": "Refract",
+          "label": "リフラクト",
+          "slug": "refract",
+          "icon": "assets/valorant/agents/waylay/skills/refract.png",
+          "aliases": [
+            "refract",
+            "リフラクト"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Saturate",
+          "label": "サチュレート",
+          "slug": "saturate",
+          "icon": "assets/valorant/agents/waylay/skills/saturate.png",
+          "aliases": [
+            "saturate",
+            "サチュレート",
+            "サチュレト"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Lightspeed",
+          "label": "ライトスピード",
+          "slug": "lightspeed",
+          "icon": "assets/valorant/agents/waylay/skills/lightspeed.png",
+          "aliases": [
+            "lightspeed",
+            "ライトスピード",
+            "ライトスピド"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Convergent Paths",
+          "label": "コンバージェントパス",
+          "slug": "convergent-paths",
+          "icon": "assets/valorant/agents/waylay/skills/convergent-paths.png",
+          "aliases": [
+            "convergent paths",
+            "コンバージェントパス",
+            "コンバジェントパス"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92eeef5d-43b5-1d4a-8d03-b3927a09034b",
+      "name": "Veto",
+      "label": "ヴェト",
+      "slug": "veto",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/veto/icon.png",
+      "aliases": [
+        "veto",
+        "ヴェト"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability2",
+          "name": "Interceptor",
+          "label": "インターセプター",
+          "slug": "interceptor",
+          "icon": "assets/valorant/agents/veto/skills/interceptor.png",
+          "aliases": [
+            "interceptor",
+            "インターセプター",
+            "インタセプタ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Crosscut",
+          "label": "クロスカット",
+          "slug": "crosscut",
+          "icon": "assets/valorant/agents/veto/skills/crosscut.png",
+          "aliases": [
+            "crosscut",
+            "クロスカット"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Evolution",
+          "label": "エボリューション",
+          "slug": "evolution",
+          "icon": "assets/valorant/agents/veto/skills/evolution.png",
+          "aliases": [
+            "evolution",
+            "エボリューション",
+            "エボリュション"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Chokehold",
+          "label": "チョークホールド",
+          "slug": "chokehold",
+          "icon": "assets/valorant/agents/veto/skills/chokehold.png",
+          "aliases": [
+            "chokehold",
+            "チョークホールド",
+            "チョクホルド"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e253930-4c05-31dd-1b6c-968525494517",
+      "name": "Omen",
+      "label": "オーメン",
+      "slug": "omen",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/omen/icon.png",
+      "aliases": [
+        "omen",
+        "オーメン",
+        "オメン"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Paranoia",
+          "label": "パラノイア",
+          "slug": "paranoia",
+          "icon": "assets/valorant/agents/omen/skills/paranoia.png",
+          "aliases": [
+            "paranoia",
+            "パラノイア"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Dark Cover",
+          "label": "ダークカヴァー",
+          "slug": "dark-cover",
+          "icon": "assets/valorant/agents/omen/skills/dark-cover.png",
+          "aliases": [
+            "dark cover",
+            "ダークカヴァー",
+            "ダクカヴァ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Shrouded Step",
+          "label": "シュラウドステップ",
+          "slug": "shrouded-step",
+          "icon": "assets/valorant/agents/omen/skills/shrouded-step.png",
+          "aliases": [
+            "shrouded step",
+            "シュラウドステップ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "From the Shadows",
+          "label": "フロム・ザ・シャドウズ",
+          "slug": "from-the-shadows",
+          "icon": "assets/valorant/agents/omen/skills/from-the-shadows.png",
+          "aliases": [
+            "from the shadows",
+            "フロム・ザ・シャドウズ",
+            "フロムザシャドウズ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e58de9c-4950-5125-93e9-a0aee9f98746",
+      "name": "Killjoy",
+      "label": "キルジョイ",
+      "slug": "killjoy",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/killjoy/icon.png",
+      "aliases": [
+        "killjoy",
+        "キルジョイ"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "Nanoswarm",
+          "label": "ナノスワーム",
+          "slug": "nanoswarm",
+          "icon": "assets/valorant/agents/killjoy/skills/nanoswarm.png",
+          "aliases": [
+            "nanoswarm",
+            "ナノスワーム",
+            "ナノスワム"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "ALARMBOT",
+          "label": "アラームボット",
+          "slug": "alarmbot",
+          "icon": "assets/valorant/agents/killjoy/skills/alarmbot.png",
+          "aliases": [
+            "alarmbot",
+            "アラームボット",
+            "アラムボット"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "TURRET",
+          "label": "タレット",
+          "slug": "turret",
+          "icon": "assets/valorant/agents/killjoy/skills/turret.png",
+          "aliases": [
+            "turret",
+            "タレット"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Lockdown",
+          "label": "ロックダウン",
+          "slug": "lockdown",
+          "icon": "assets/valorant/agents/killjoy/skills/lockdown.png",
+          "aliases": [
+            "lockdown",
+            "ロックダウン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1dbf2edd-4729-0984-3115-daa5eed44993",
+      "name": "Clove",
+      "label": "クローヴ",
+      "slug": "clove",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/clove/icon.png",
+      "aliases": [
+        "clove",
+        "クローヴ",
+        "クロヴ"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "Pick-me-up",
+          "label": "ピック・ミー・アップ",
+          "slug": "pick-me-up",
+          "icon": "assets/valorant/agents/clove/skills/pick-me-up.png",
+          "aliases": [
+            "pick-me-up",
+            "ピック・ミー・アップ",
+            "ピックミーアップ",
+            "ピック・ミ・アップ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Ruse",
+          "label": "ルース",
+          "slug": "ruse",
+          "icon": "assets/valorant/agents/clove/skills/ruse.png",
+          "aliases": [
+            "ruse",
+            "ルース",
+            "ルス"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Not Dead Yet",
+          "label": "ノット・デッド・イェット",
+          "slug": "not-dead-yet",
+          "icon": "assets/valorant/agents/clove/skills/not-dead-yet.png",
+          "aliases": [
+            "not dead yet",
+            "ノット・デッド・イェット",
+            "ノットデッドイェット"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Meddle",
+          "label": "メドル",
+          "slug": "meddle",
+          "icon": "assets/valorant/agents/clove/skills/meddle.png",
+          "aliases": [
+            "meddle",
+            "メドル"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "601dbbe7-43ce-be57-2a40-4abd24953621",
+      "name": "KAY/O",
+      "label": "ケイ・オー",
+      "slug": "kayo",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/kayo/icon.png",
+      "aliases": [
+        "kay/o",
+        "ケイ・オー",
+        "ケイオー",
+        "ケイ・オ"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "FRAG/ment",
+          "label": "フラグ/メント",
+          "slug": "frag-ment",
+          "icon": "assets/valorant/agents/kayo/skills/frag-ment.png",
+          "aliases": [
+            "frag/ment",
+            "フラグ/メント"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "FLASH/drive",
+          "label": "フラッシュ/ドライブ",
+          "slug": "flash-drive",
+          "icon": "assets/valorant/agents/kayo/skills/flash-drive.png",
+          "aliases": [
+            "flash/drive",
+            "フラッシュ/ドライブ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "ZERO/point",
+          "label": "ゼロ/ポイント",
+          "slug": "zero-point",
+          "icon": "assets/valorant/agents/kayo/skills/zero-point.png",
+          "aliases": [
+            "zero/point",
+            "ゼロ/ポイント"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "NULL/cmd",
+          "label": "ヌル/コマンド",
+          "slug": "null-cmd",
+          "icon": "assets/valorant/agents/kayo/skills/null-cmd.png",
+          "aliases": [
+            "null/cmd",
+            "ヌル/コマンド"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e370fa57-4757-3604-3648-499e1f642d3f",
+      "name": "Gekko",
+      "label": "ゲッコー",
+      "slug": "gekko",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/gekko/icon.png",
+      "aliases": [
+        "gekko",
+        "ゲッコー",
+        "ゲッコ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Wingman",
+          "label": "ウィングマン",
+          "slug": "wingman",
+          "icon": "assets/valorant/agents/gekko/skills/wingman.png",
+          "aliases": [
+            "wingman",
+            "ウィングマン"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Dizzy",
+          "label": "ディジー",
+          "slug": "dizzy",
+          "icon": "assets/valorant/agents/gekko/skills/dizzy.png",
+          "aliases": [
+            "dizzy",
+            "ディジー",
+            "ディジ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Mosh Pit",
+          "label": "モッシュピット",
+          "slug": "mosh-pit",
+          "icon": "assets/valorant/agents/gekko/skills/mosh-pit.png",
+          "aliases": [
+            "mosh pit",
+            "モッシュピット"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Thrash",
+          "label": "スラッシュ",
+          "slug": "thrash",
+          "icon": "assets/valorant/agents/gekko/skills/thrash.png",
+          "aliases": [
+            "thrash",
+            "スラッシュ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "117ed9e3-49f3-6512-3ccf-0cada7e3823b",
+      "name": "Cypher",
+      "label": "サイファー",
+      "slug": "cypher",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/cypher/icon.png",
+      "aliases": [
+        "cypher",
+        "サイファー",
+        "サイファ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Cyber Cage",
+          "label": "サイバーケージ",
+          "slug": "cyber-cage",
+          "icon": "assets/valorant/agents/cypher/skills/cyber-cage.png",
+          "aliases": [
+            "cyber cage",
+            "サイバーケージ",
+            "サイバケジ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Spycam",
+          "label": "スパイカメラ",
+          "slug": "spycam",
+          "icon": "assets/valorant/agents/cypher/skills/spycam.png",
+          "aliases": [
+            "spycam",
+            "スパイカメラ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Trapwire",
+          "label": "トラップワイヤー",
+          "slug": "trapwire",
+          "icon": "assets/valorant/agents/cypher/skills/trapwire.png",
+          "aliases": [
+            "trapwire",
+            "トラップワイヤー",
+            "トラップワイヤ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Neural Theft",
+          "label": "ニューラルセフト",
+          "slug": "neural-theft",
+          "icon": "assets/valorant/agents/cypher/skills/neural-theft.png",
+          "aliases": [
+            "neural theft",
+            "ニューラルセフト",
+            "ニュラルセフト"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "add6443a-41bd-e414-f6ad-e58d267f4e95",
+      "name": "Jett",
+      "label": "ジェット",
+      "slug": "jett",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/jett/icon.png",
+      "aliases": [
+        "jett",
+        "ジェット"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Updraft",
+          "label": "アップドラフト",
+          "slug": "updraft",
+          "icon": "assets/valorant/agents/jett/skills/updraft.png",
+          "aliases": [
+            "updraft",
+            "アップドラフト"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Tailwind",
+          "label": "テイルウィンド",
+          "slug": "tailwind",
+          "icon": "assets/valorant/agents/jett/skills/tailwind.png",
+          "aliases": [
+            "tailwind",
+            "テイルウィンド"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Cloudburst",
+          "label": "クラウドバースト",
+          "slug": "cloudburst",
+          "icon": "assets/valorant/agents/jett/skills/cloudburst.png",
+          "aliases": [
+            "cloudburst",
+            "クラウドバースト",
+            "クラウドバスト"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Blade Storm",
+          "label": "ブレードストーム",
+          "slug": "blade-storm",
+          "icon": "assets/valorant/agents/jett/skills/blade-storm.png",
+          "aliases": [
+            "blade storm",
+            "ブレードストーム",
+            "ブレドストム"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f2a04ca-43e0-be17-7f36-b3908627744d",
+      "name": "Skye",
+      "label": "スカイ",
+      "slug": "skye",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/skye/icon.png",
+      "aliases": [
+        "skye",
+        "スカイ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Trailblazer",
+          "label": "トレイルブレイザー",
+          "slug": "trailblazer",
+          "icon": "assets/valorant/agents/skye/skills/trailblazer.png",
+          "aliases": [
+            "trailblazer",
+            "トレイルブレイザー",
+            "トレイルブレイザ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Guiding Light",
+          "label": "ガイディングライト",
+          "slug": "guiding-light",
+          "icon": "assets/valorant/agents/skye/skills/guiding-light.png",
+          "aliases": [
+            "guiding light",
+            "ガイディングライト"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Regrowth",
+          "label": "リグロウス",
+          "slug": "regrowth",
+          "icon": "assets/valorant/agents/skye/skills/regrowth.png",
+          "aliases": [
+            "regrowth",
+            "リグロウス"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Seekers",
+          "label": "シーカー",
+          "slug": "seekers",
+          "icon": "assets/valorant/agents/skye/skills/seekers.png",
+          "aliases": [
+            "seekers",
+            "シーカー",
+            "シカ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "569fdd95-4d10-43ab-ca70-79becc718b46",
+      "name": "Sage",
+      "label": "セージ",
+      "slug": "sage",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/sage/icon.png",
+      "aliases": [
+        "sage",
+        "セージ",
+        "セジ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Slow Orb",
+          "label": "スロウオーブ",
+          "slug": "slow-orb",
+          "icon": "assets/valorant/agents/sage/skills/slow-orb.png",
+          "aliases": [
+            "slow orb",
+            "スロウオーブ",
+            "スロウオブ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Healing Orb",
+          "label": "ヒーリングオーブ",
+          "slug": "healing-orb",
+          "icon": "assets/valorant/agents/sage/skills/healing-orb.png",
+          "aliases": [
+            "healing orb",
+            "ヒーリングオーブ",
+            "ヒリングオブ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Barrier Orb",
+          "label": "バリアオーブ",
+          "slug": "barrier-orb",
+          "icon": "assets/valorant/agents/sage/skills/barrier-orb.png",
+          "aliases": [
+            "barrier orb",
+            "バリアオーブ",
+            "バリアオブ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Resurrection",
+          "label": "リザレクション",
+          "slug": "resurrection",
+          "icon": "assets/valorant/agents/sage/skills/resurrection.png",
+          "aliases": [
+            "resurrection",
+            "リザレクション"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "320b2a48-4d9b-a075-30f1-1f93a9b638fa",
+      "name": "Sova",
+      "label": "ソーヴァ",
+      "slug": "sova",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/sova/icon.png",
+      "aliases": [
+        "sova",
+        "ソーヴァ",
+        "ソヴァ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Shock Bolt",
+          "label": "ショックボルト",
+          "slug": "shock-bolt",
+          "icon": "assets/valorant/agents/sova/skills/shock-bolt.png",
+          "aliases": [
+            "shock bolt",
+            "ショックボルト"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Recon Bolt",
+          "label": "リコンボルト",
+          "slug": "recon-bolt",
+          "icon": "assets/valorant/agents/sova/skills/recon-bolt.png",
+          "aliases": [
+            "recon bolt",
+            "リコンボルト"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Owl Drone",
+          "label": "オウルドローン",
+          "slug": "owl-drone",
+          "icon": "assets/valorant/agents/sova/skills/owl-drone.png",
+          "aliases": [
+            "owl drone",
+            "オウルドローン",
+            "オウルドロン"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Hunter's Fury",
+          "label": "ハンターズフューリー",
+          "slug": "hunter-s-fury",
+          "icon": "assets/valorant/agents/sova/skills/hunter-s-fury.png",
+          "aliases": [
+            "hunter's fury",
+            "ハンターズフューリー",
+            "ハンタズフュリ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22697a3d-45bf-8dd7-4fec-84a9e28c69d7",
+      "name": "Chamber",
+      "label": "チェンバー",
+      "slug": "chamber",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/chamber/icon.png",
+      "aliases": [
+        "chamber",
+        "チェンバー",
+        "チェンバ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability2",
+          "name": "Rendezvous",
+          "label": "ランデヴー",
+          "slug": "rendezvous",
+          "icon": "assets/valorant/agents/chamber/skills/rendezvous.png",
+          "aliases": [
+            "rendezvous",
+            "ランデヴー",
+            "ランデヴ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Trademark",
+          "label": "トレードマーク",
+          "slug": "trademark",
+          "icon": "assets/valorant/agents/chamber/skills/trademark.png",
+          "aliases": [
+            "trademark",
+            "トレードマーク",
+            "トレドマク"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Headhunter",
+          "label": "ヘッドハンター",
+          "slug": "headhunter",
+          "icon": "assets/valorant/agents/chamber/skills/headhunter.png",
+          "aliases": [
+            "headhunter",
+            "ヘッドハンター",
+            "ヘッドハンタ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Tour De Force",
+          "label": "ツール・ド・フォース",
+          "slug": "tour-de-force",
+          "icon": "assets/valorant/agents/chamber/skills/tour-de-force.png",
+          "aliases": [
+            "tour de force",
+            "ツール・ド・フォース",
+            "ツールドフォース",
+            "ツル・ド・フォス"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc8b64c8-4b25-4ff9-6e7f-37b4da43d235",
+      "name": "Deadlock",
+      "label": "デッドロック",
+      "slug": "deadlock",
+      "role": "Sentinel",
+      "icon": "assets/valorant/agents/deadlock/icon.png",
+      "aliases": [
+        "deadlock",
+        "デッドロック"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Sonic Sensor",
+          "label": "ソニックセンサー",
+          "slug": "sonic-sensor",
+          "icon": "assets/valorant/agents/deadlock/skills/sonic-sensor.png",
+          "aliases": [
+            "sonic sensor",
+            "ソニックセンサー",
+            "ソニックセンサ"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Barrier Mesh",
+          "label": "バリアメッシュ",
+          "slug": "barrier-mesh",
+          "icon": "assets/valorant/agents/deadlock/skills/barrier-mesh.png",
+          "aliases": [
+            "barrier mesh",
+            "バリアメッシュ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "GravNet",
+          "label": "グラヴネット",
+          "slug": "gravnet",
+          "icon": "assets/valorant/agents/deadlock/skills/gravnet.png",
+          "aliases": [
+            "gravnet",
+            "グラヴネット"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Annihilation",
+          "label": "アナイアレーション",
+          "slug": "annihilation",
+          "icon": "assets/valorant/agents/deadlock/skills/annihilation.png",
+          "aliases": [
+            "annihilation",
+            "アナイアレーション",
+            "アナイアレション"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b444168c-4e35-8076-db47-ef9bf368f384",
+      "name": "Tejo",
+      "label": "テホ",
+      "slug": "tejo",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/tejo/icon.png",
+      "aliases": [
+        "tejo",
+        "テホ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability2",
+          "name": "Guided Salvo",
+          "label": "ガイデッドサルボ",
+          "slug": "guided-salvo",
+          "icon": "assets/valorant/agents/tejo/skills/guided-salvo.png",
+          "aliases": [
+            "guided salvo",
+            "ガイデッドサルボ"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Special Delivery",
+          "label": "スペシャルデリバリー",
+          "slug": "special-delivery",
+          "icon": "assets/valorant/agents/tejo/skills/special-delivery.png",
+          "aliases": [
+            "special delivery",
+            "スペシャルデリバリー",
+            "スペシャルデリバリ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Armageddon",
+          "label": "アルマゲドン",
+          "slug": "armageddon",
+          "icon": "assets/valorant/agents/tejo/skills/armageddon.png",
+          "aliases": [
+            "armageddon",
+            "アルマゲドン"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Stealth Drone",
+          "label": "ステルスドローン",
+          "slug": "stealth-drone",
+          "icon": "assets/valorant/agents/tejo/skills/stealth-drone.png",
+          "aliases": [
+            "stealth drone",
+            "ステルスドローン",
+            "ステルスドロン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb2a4828-46eb-8cd1-e765-15848195d751",
+      "name": "Neon",
+      "label": "ネオン",
+      "slug": "neon",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/neon/icon.png",
+      "aliases": [
+        "neon",
+        "ネオン"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability2",
+          "name": "High Gear",
+          "label": "ハイギア",
+          "slug": "high-gear",
+          "icon": "assets/valorant/agents/neon/skills/high-gear.png",
+          "aliases": [
+            "high gear",
+            "ハイギア"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Relay Bolt",
+          "label": "リレーボルト",
+          "slug": "relay-bolt",
+          "icon": "assets/valorant/agents/neon/skills/relay-bolt.png",
+          "aliases": [
+            "relay bolt",
+            "リレーボルト",
+            "リレボルト"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Fast Lane",
+          "label": "ファストレーン",
+          "slug": "fast-lane",
+          "icon": "assets/valorant/agents/neon/skills/fast-lane.png",
+          "aliases": [
+            "fast lane",
+            "ファストレーン",
+            "ファストレン"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Overdrive",
+          "label": "オーバードライブ",
+          "slug": "overdrive",
+          "icon": "assets/valorant/agents/neon/skills/overdrive.png",
+          "aliases": [
+            "overdrive",
+            "オーバードライブ",
+            "オバドライブ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "95b78ed7-4637-86d9-7e41-71ba8c293152",
+      "name": "Harbor",
+      "label": "ハーバー",
+      "slug": "harbor",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/harbor/icon.png",
+      "aliases": [
+        "harbor",
+        "ハーバー",
+        "ハバ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "High Tide",
+          "label": "ハイタイド",
+          "slug": "high-tide",
+          "icon": "assets/valorant/agents/harbor/skills/high-tide.png",
+          "aliases": [
+            "high tide",
+            "ハイタイド"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Storm Surge",
+          "label": "ストームサージ",
+          "slug": "storm-surge",
+          "icon": "assets/valorant/agents/harbor/skills/storm-surge.png",
+          "aliases": [
+            "storm surge",
+            "ストームサージ",
+            "ストムサジ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Cove",
+          "label": "コーヴ",
+          "slug": "cove",
+          "icon": "assets/valorant/agents/harbor/skills/cove.png",
+          "aliases": [
+            "cove",
+            "コーヴ",
+            "コヴ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Reckoning",
+          "label": "レコニング",
+          "slug": "reckoning",
+          "icon": "assets/valorant/agents/harbor/skills/reckoning.png",
+          "aliases": [
+            "reckoning",
+            "レコニング"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dade69b4-4f5a-8528-247b-219e5a1facd6",
+      "name": "Fade",
+      "label": "フェイド",
+      "slug": "fade",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/fade/icon.png",
+      "aliases": [
+        "fade",
+        "フェイド"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Seize",
+          "label": "シーズ",
+          "slug": "seize",
+          "icon": "assets/valorant/agents/fade/skills/seize.png",
+          "aliases": [
+            "seize",
+            "シーズ",
+            "シズ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Haunt",
+          "label": "ホウント",
+          "slug": "haunt",
+          "icon": "assets/valorant/agents/fade/skills/haunt.png",
+          "aliases": [
+            "haunt",
+            "ホウント"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Prowler",
+          "label": "プラウラー",
+          "slug": "prowler",
+          "icon": "assets/valorant/agents/fade/skills/prowler.png",
+          "aliases": [
+            "prowler",
+            "プラウラー",
+            "プラウラ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Nightfall",
+          "label": "ナイトフォール",
+          "slug": "nightfall",
+          "icon": "assets/valorant/agents/fade/skills/nightfall.png",
+          "aliases": [
+            "nightfall",
+            "ナイトフォール",
+            "ナイトフォル"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb93336a-449b-9c1b-0a54-a891f7921d69",
+      "name": "Phoenix",
+      "label": "フェニックス",
+      "slug": "phoenix",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/phoenix/icon.png",
+      "aliases": [
+        "phoenix",
+        "フェニックス"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "Blaze",
+          "label": "ブレイズ",
+          "slug": "blaze",
+          "icon": "assets/valorant/agents/phoenix/skills/blaze.png",
+          "aliases": [
+            "blaze",
+            "ブレイズ"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Hot Hands",
+          "label": "ホットハンズ",
+          "slug": "hot-hands",
+          "icon": "assets/valorant/agents/phoenix/skills/hot-hands.png",
+          "aliases": [
+            "hot hands",
+            "ホットハンズ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Curveball",
+          "label": "カーブボール",
+          "slug": "curveball",
+          "icon": "assets/valorant/agents/phoenix/skills/curveball.png",
+          "aliases": [
+            "curveball",
+            "カーブボール",
+            "カブボル"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Run it Back",
+          "label": "ラン・イット・バック",
+          "slug": "run-it-back",
+          "icon": "assets/valorant/agents/phoenix/skills/run-it-back.png",
+          "aliases": [
+            "run it back",
+            "ラン・イット・バック",
+            "ランイットバック"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f8d3a7f-467b-97f3-062c-13acf203c006",
+      "name": "Breach",
+      "label": "ブリーチ",
+      "slug": "breach",
+      "role": "Initiator",
+      "icon": "assets/valorant/agents/breach/icon.png",
+      "aliases": [
+        "breach",
+        "ブリーチ",
+        "ブリチ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Flashpoint",
+          "label": "フラッシュポイント",
+          "slug": "flashpoint",
+          "icon": "assets/valorant/agents/breach/skills/flashpoint.png",
+          "aliases": [
+            "flashpoint",
+            "フラッシュポイント"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Fault Line",
+          "label": "フォールトライン",
+          "slug": "fault-line",
+          "icon": "assets/valorant/agents/breach/skills/fault-line.png",
+          "aliases": [
+            "fault line",
+            "フォールトライン",
+            "フォルトライン"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Aftershock",
+          "label": "アフターショック",
+          "slug": "aftershock",
+          "icon": "assets/valorant/agents/breach/skills/aftershock.png",
+          "aliases": [
+            "aftershock",
+            "アフターショック",
+            "アフタショック"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Rolling Thunder",
+          "label": "ローリングサンダー",
+          "slug": "rolling-thunder",
+          "icon": "assets/valorant/agents/breach/skills/rolling-thunder.png",
+          "aliases": [
+            "rolling thunder",
+            "ローリングサンダー",
+            "ロリングサンダ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f0d8ba9-4140-b941-57d3-a7ad57c6b417",
+      "name": "Brimstone",
+      "label": "ブリムストーン",
+      "slug": "brimstone",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/brimstone/icon.png",
+      "aliases": [
+        "brimstone",
+        "ブリムストーン",
+        "ブリムストン"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "Stim Beacon",
+          "label": "スティムビーコン",
+          "slug": "stim-beacon",
+          "icon": "assets/valorant/agents/brimstone/skills/stim-beacon.png",
+          "aliases": [
+            "stim beacon",
+            "スティムビーコン",
+            "スティムビコン"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Incendiary",
+          "label": "インセンディアリー",
+          "slug": "incendiary",
+          "icon": "assets/valorant/agents/brimstone/skills/incendiary.png",
+          "aliases": [
+            "incendiary",
+            "インセンディアリー",
+            "インセンディアリ"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Sky Smoke",
+          "label": "スカイスモーク",
+          "slug": "sky-smoke",
+          "icon": "assets/valorant/agents/brimstone/skills/sky-smoke.png",
+          "aliases": [
+            "sky smoke",
+            "スカイスモーク",
+            "スカイスモク"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Orbital Strike",
+          "label": "オービタルストライク",
+          "slug": "orbital-strike",
+          "icon": "assets/valorant/agents/brimstone/skills/orbital-strike.png",
+          "aliases": [
+            "orbital strike",
+            "オービタルストライク",
+            "オビタルストライク"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c8a4701-4de6-9355-b254-e09bc2a34b72",
+      "name": "Miks",
+      "label": "ミックス",
+      "slug": "miks",
+      "role": "Controller",
+      "icon": "assets/valorant/agents/miks/icon.png",
+      "aliases": [
+        "miks",
+        "ミックス"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "M-pulse",
+          "label": "エムパルス",
+          "slug": "m-pulse",
+          "icon": "assets/valorant/agents/miks/skills/m-pulse.png",
+          "aliases": [
+            "m-pulse",
+            "エムパルス"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Waveform",
+          "label": "ウェーブフォーム",
+          "slug": "waveform",
+          "icon": "assets/valorant/agents/miks/skills/waveform.png",
+          "aliases": [
+            "waveform",
+            "ウェーブフォーム",
+            "ウェブフォム"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "Harmonize",
+          "label": "ハーモナイズ",
+          "slug": "harmonize",
+          "icon": "assets/valorant/agents/miks/skills/harmonize.png",
+          "aliases": [
+            "harmonize",
+            "ハーモナイズ",
+            "ハモナイズ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Bassquake",
+          "label": "ベースクエイク",
+          "slug": "bassquake",
+          "icon": "assets/valorant/agents/miks/skills/bassquake.png",
+          "aliases": [
+            "bassquake",
+            "ベースクエイク",
+            "ベスクエイク"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f94d92c-4234-0a36-9646-3a87eb8b5c89",
+      "name": "Yoru",
+      "label": "ヨル",
+      "slug": "yoru",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/yoru/icon.png",
+      "aliases": [
+        "yoru",
+        "ヨル"
+      ],
+      "abilities": [
+        {
+          "slot": "Grenade",
+          "name": "FAKEOUT",
+          "label": "フェイクアウト",
+          "slug": "fakeout",
+          "icon": "assets/valorant/agents/yoru/skills/fakeout.png",
+          "aliases": [
+            "fakeout",
+            "フェイクアウト"
+          ]
+        },
+        {
+          "slot": "Ability1",
+          "name": "BLINDSIDE",
+          "label": "ブラインドサイド",
+          "slug": "blindside",
+          "icon": "assets/valorant/agents/yoru/skills/blindside.png",
+          "aliases": [
+            "blindside",
+            "ブラインドサイド"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "GATECRASH",
+          "label": "ゲートクラッシュ",
+          "slug": "gatecrash",
+          "icon": "assets/valorant/agents/yoru/skills/gatecrash.png",
+          "aliases": [
+            "gatecrash",
+            "ゲートクラッシュ",
+            "ゲトクラッシュ"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "DIMENSIONAL DRIFT",
+          "label": "ディメンショナルドリフト",
+          "slug": "dimensional-drift",
+          "icon": "assets/valorant/agents/yoru/skills/dimensional-drift.png",
+          "aliases": [
+            "dimensional drift",
+            "ディメンショナルドリフト"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f94c3b30-42be-e959-889c-5aa313dba261",
+      "name": "Raze",
+      "label": "レイズ",
+      "slug": "raze",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/raze/icon.png",
+      "aliases": [
+        "raze",
+        "レイズ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Blast Pack",
+          "label": "ブラストパック",
+          "slug": "blast-pack",
+          "icon": "assets/valorant/agents/raze/skills/blast-pack.png",
+          "aliases": [
+            "blast pack",
+            "ブラストパック"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Paint Shells",
+          "label": "ペイント弾",
+          "slug": "paint-shells",
+          "icon": "assets/valorant/agents/raze/skills/paint-shells.png",
+          "aliases": [
+            "paint shells",
+            "ペイント弾"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Boom Bot",
+          "label": "ブームボット",
+          "slug": "boom-bot",
+          "icon": "assets/valorant/agents/raze/skills/boom-bot.png",
+          "aliases": [
+            "boom bot",
+            "ブームボット",
+            "ブムボット"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Showstopper",
+          "label": "ショーストッパー",
+          "slug": "showstopper",
+          "icon": "assets/valorant/agents/raze/skills/showstopper.png",
+          "aliases": [
+            "showstopper",
+            "ショーストッパー",
+            "ショストッパ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3bfb853-43b2-7238-a4f1-ad90e9e46bcc",
+      "name": "Reyna",
+      "label": "レイナ",
+      "slug": "reyna",
+      "role": "Duelist",
+      "icon": "assets/valorant/agents/reyna/icon.png",
+      "aliases": [
+        "reyna",
+        "レイナ"
+      ],
+      "abilities": [
+        {
+          "slot": "Ability1",
+          "name": "Devour",
+          "label": "デバウアー",
+          "slug": "devour",
+          "icon": "assets/valorant/agents/reyna/skills/devour.png",
+          "aliases": [
+            "devour",
+            "デバウアー",
+            "デバウア"
+          ]
+        },
+        {
+          "slot": "Ability2",
+          "name": "Dismiss",
+          "label": "ディスミス",
+          "slug": "dismiss",
+          "icon": "assets/valorant/agents/reyna/skills/dismiss.png",
+          "aliases": [
+            "dismiss",
+            "ディスミス"
+          ]
+        },
+        {
+          "slot": "Grenade",
+          "name": "Leer",
+          "label": "リーア",
+          "slug": "leer",
+          "icon": "assets/valorant/agents/reyna/skills/leer.png",
+          "aliases": [
+            "leer",
+            "リーア",
+            "リア"
+          ]
+        },
+        {
+          "slot": "Ultimate",
+          "name": "Empress",
+          "label": "エンプレス",
+          "slug": "empress",
+          "icon": "assets/valorant/agents/reyna/skills/empress.png",
+          "aliases": [
+            "empress",
+            "エンプレス"
+          ]
+        }
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "e2ad5c54-4114-a870-9641-8ea21279579a",
+      "name": "Icebox",
+      "label": "アイスボックス",
+      "slug": "icebox",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/icebox/icon.png",
+      "splash": "assets/valorant/maps/icebox/splash.png",
+      "aliases": [
+        "icebox",
+        "アイスボックス"
+      ],
+      "callouts": [
+        {
+          "area": "B",
+          "name": "Garage"
+        },
+        {
+          "area": "A",
+          "name": "Belt"
+        },
+        {
+          "area": "A",
+          "name": "Nest"
+        },
+        {
+          "area": "A",
+          "name": "Pipes"
+        },
+        {
+          "area": "A",
+          "name": "Rafters"
+        },
+        {
+          "area": "A",
+          "name": "Screen"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Yellow"
+        },
+        {
+          "area": "B",
+          "name": "Back"
+        },
+        {
+          "area": "B",
+          "name": "Cubby"
+        },
+        {
+          "area": "B",
+          "name": "Green"
+        },
+        {
+          "area": "B",
+          "name": "Hall"
+        },
+        {
+          "area": "B",
+          "name": "Hut"
+        },
+        {
+          "area": "B",
+          "name": "Kitchen"
+        },
+        {
+          "area": "B",
+          "name": "Orange"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Snowman"
+        },
+        {
+          "area": "B",
+          "name": "Snow Pile"
+        },
+        {
+          "area": "B",
+          "name": "Tube"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Mid",
+          "name": "Blue"
+        },
+        {
+          "area": "Mid",
+          "name": "Boiler"
+        },
+        {
+          "area": "Mid",
+          "name": "Pallet"
+        },
+        {
+          "area": "B",
+          "name": "Fence"
+        }
+      ]
+    },
+    {
+      "id": "7eaecc1b-4337-bbf6-6ab9-04b8f06b3319",
+      "name": "Ascent",
+      "label": "アセント",
+      "slug": "ascent",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/ascent/icon.png",
+      "splash": "assets/valorant/maps/ascent/splash.png",
+      "aliases": [
+        "ascent",
+        "アセント"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Tree"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Window"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Lobby"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "B",
+          "name": "Boat House"
+        },
+        {
+          "area": "Mid",
+          "name": "Bottom"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "Mid",
+          "name": "Catwalk"
+        },
+        {
+          "area": "Mid",
+          "name": "Cubby"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "A",
+          "name": "Garden"
+        },
+        {
+          "area": "Mid",
+          "name": "Market"
+        },
+        {
+          "area": "Mid",
+          "name": "Courtyard"
+        },
+        {
+          "area": "Mid",
+          "name": "Link"
+        },
+        {
+          "area": "Mid",
+          "name": "Pizza"
+        },
+        {
+          "area": "A",
+          "name": "Rafters"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        },
+        {
+          "area": "A",
+          "name": "Wine"
+        }
+      ]
+    },
+    {
+      "id": "224b0a95-48b9-f703-1bd8-67aca101a61f",
+      "name": "Abyss",
+      "label": "アビス",
+      "slug": "abyss",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/abyss/icon.png",
+      "splash": "assets/valorant/maps/abyss/splash.png",
+      "aliases": [
+        "abyss",
+        "アビス"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Bridge"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "A",
+          "name": "Tower"
+        },
+        {
+          "area": "Mid",
+          "name": "Bend"
+        },
+        {
+          "area": "B",
+          "name": "Link"
+        },
+        {
+          "area": "B",
+          "name": "Lobby"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "B",
+          "name": "Nest"
+        },
+        {
+          "area": "Mid",
+          "name": "Bottom"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "Mid",
+          "name": "Catwalk"
+        },
+        {
+          "area": "B",
+          "name": "Danger"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Mid",
+          "name": "Library"
+        },
+        {
+          "area": "A",
+          "name": "Secret"
+        },
+        {
+          "area": "A",
+          "name": "Security"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        },
+        {
+          "area": "B",
+          "name": "Tower"
+        },
+        {
+          "area": "A",
+          "name": "Vent"
+        }
+      ]
+    },
+    {
+      "id": "1c18ab1f-420d-0d8b-71d0-77ad3c439115",
+      "name": "Corrode",
+      "label": "カロード",
+      "slug": "corrode",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/corrode/icon.png",
+      "splash": "assets/valorant/maps/corrode/splash.png",
+      "aliases": [
+        "corrode",
+        "カロード",
+        "カロド"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Crane"
+        },
+        {
+          "area": "A",
+          "name": "Elbow"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Pocket"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "A",
+          "name": "Yard"
+        },
+        {
+          "area": "B",
+          "name": "Arch"
+        },
+        {
+          "area": "B",
+          "name": "Elbow"
+        },
+        {
+          "area": "B",
+          "name": "Link"
+        },
+        {
+          "area": "B",
+          "name": "Lobby"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "Mid",
+          "name": "Bottom"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Tower"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Mid",
+          "name": "Stairs"
+        },
+        {
+          "area": "Mid",
+          "name": "Window"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        }
+      ]
+    },
+    {
+      "id": "92584fbe-486a-b1b2-9faa-39b0f486b498",
+      "name": "Sunset",
+      "label": "サンセット",
+      "slug": "sunset",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/sunset/icon.png",
+      "splash": "assets/valorant/maps/sunset/splash.png",
+      "aliases": [
+        "sunset",
+        "サンセット"
+      ],
+      "callouts": [
+        {
+          "area": "B",
+          "name": "Boba"
+        },
+        {
+          "area": "Mid",
+          "name": "Tiles"
+        },
+        {
+          "area": "B",
+          "name": "Market"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "B",
+          "name": "Lobby"
+        },
+        {
+          "area": "Mid",
+          "name": "Bottom"
+        },
+        {
+          "area": "Mid",
+          "name": "Courtyard"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Elbow"
+        },
+        {
+          "area": "A",
+          "name": "Alley"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        }
+      ]
+    },
+    {
+      "id": "d960549e-485c-e861-8d71-aa9d1aed12a2",
+      "name": "Split",
+      "label": "スプリット",
+      "slug": "split",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/split/icon.png",
+      "splash": "assets/valorant/maps/split/splash.png",
+      "aliases": [
+        "split",
+        "スプリット"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Back"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Rafters"
+        },
+        {
+          "area": "A",
+          "name": "Ramps"
+        },
+        {
+          "area": "A",
+          "name": "Screens"
+        },
+        {
+          "area": "A",
+          "name": "Sewer"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Tower"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Alley"
+        },
+        {
+          "area": "B",
+          "name": "Back"
+        },
+        {
+          "area": "B",
+          "name": "Link"
+        },
+        {
+          "area": "B",
+          "name": "Garage"
+        },
+        {
+          "area": "B",
+          "name": "Rafters"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Stairs"
+        },
+        {
+          "area": "B",
+          "name": "Tower"
+        },
+        {
+          "area": "B",
+          "name": "Lobby"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Mid",
+          "name": "Bottom"
+        },
+        {
+          "area": "Mid",
+          "name": "Mail"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        },
+        {
+          "area": "Mid",
+          "name": "Vent"
+        }
+      ]
+    },
+    {
+      "id": "fd267378-4d1d-484f-ff52-77821ed10dc2",
+      "name": "Pearl",
+      "label": "パール",
+      "slug": "pearl",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/pearl/icon.png",
+      "splash": "assets/valorant/maps/pearl/splash.png",
+      "aliases": [
+        "pearl",
+        "パール",
+        "パル"
+      ],
+      "callouts": [
+        {
+          "area": "B",
+          "name": "Hall"
+        },
+        {
+          "area": "Mid",
+          "name": "Doors"
+        },
+        {
+          "area": "Mid",
+          "name": "Connector"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Water"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "A",
+          "name": "Flowers"
+        },
+        {
+          "area": "A",
+          "name": "Secret"
+        },
+        {
+          "area": "A",
+          "name": "Dugout"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Records"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        },
+        {
+          "area": "B",
+          "name": "Tunnel"
+        },
+        {
+          "area": "B",
+          "name": "Tower"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Restaurant"
+        },
+        {
+          "area": "B",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Art"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "Mid",
+          "name": "Plaza"
+        },
+        {
+          "area": "Mid",
+          "name": "Shops"
+        },
+        {
+          "area": "B",
+          "name": "Club"
+        },
+        {
+          "area": "B",
+          "name": "Ramp"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Screen"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        }
+      ]
+    },
+    {
+      "id": "2c9d57ec-4431-9c5e-2939-8f9ef6dd5cba",
+      "name": "Bind",
+      "label": "バインド",
+      "slug": "bind",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/bind/icon.png",
+      "splash": "assets/valorant/maps/bind/splash.png",
+      "aliases": [
+        "bind",
+        "バインド"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Exit"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Short"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Teleporter"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Exit"
+        },
+        {
+          "area": "B",
+          "name": "Hall"
+        },
+        {
+          "area": "B",
+          "name": "Link"
+        },
+        {
+          "area": "B",
+          "name": "Fountain"
+        },
+        {
+          "area": "B",
+          "name": "Long"
+        },
+        {
+          "area": "B",
+          "name": "Short"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Teleporter"
+        },
+        {
+          "area": "B",
+          "name": "Window"
+        },
+        {
+          "area": "A",
+          "name": "Bath"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Cave"
+        },
+        {
+          "area": "A",
+          "name": "Cubby"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Elbow"
+        },
+        {
+          "area": "B",
+          "name": "Garden"
+        },
+        {
+          "area": "A",
+          "name": "Lamps"
+        },
+        {
+          "area": "A",
+          "name": "Tower"
+        }
+      ]
+    },
+    {
+      "id": "b529448b-4d60-346e-e89e-00a4c527a405",
+      "name": "Fracture",
+      "label": "フラクチャー",
+      "slug": "fracture",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/fracture/icon.png",
+      "splash": "assets/valorant/maps/fracture/splash.png",
+      "aliases": [
+        "fracture",
+        "フラクチャー",
+        "フラクチャ"
+      ],
+      "callouts": [
+        {
+          "area": "Attacker Side",
+          "name": "Bridge"
+        },
+        {
+          "area": "B",
+          "name": "Bench"
+        },
+        {
+          "area": "B",
+          "name": "Arcade"
+        },
+        {
+          "area": "B",
+          "name": "Tower"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Generator"
+        },
+        {
+          "area": "B",
+          "name": "Link"
+        },
+        {
+          "area": "B",
+          "name": "Canteen"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "B",
+          "name": "Tree"
+        },
+        {
+          "area": "B",
+          "name": "Tunnel"
+        },
+        {
+          "area": "A",
+          "name": "Hall"
+        },
+        {
+          "area": "A",
+          "name": "Door"
+        },
+        {
+          "area": "A",
+          "name": "Rope"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Drop"
+        },
+        {
+          "area": "A",
+          "name": "Dish"
+        },
+        {
+          "area": "A",
+          "name": "Gate"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        }
+      ]
+    },
+    {
+      "id": "2fb9a4fd-47b8-4e7d-a969-74b4046ebd53",
+      "name": "Breeze",
+      "label": "ブリーズ",
+      "slug": "breeze",
+      "tacticalDescription": "A/B Sites",
+      "sites": [
+        "A",
+        "B"
+      ],
+      "icon": "assets/valorant/maps/breeze/icon.png",
+      "splash": "assets/valorant/maps/breeze/splash.png",
+      "aliases": [
+        "breeze",
+        "ブリーズ",
+        "ブリズ"
+      ],
+      "callouts": [
+        {
+          "area": "Mid",
+          "name": "Hall"
+        },
+        {
+          "area": "A",
+          "name": "Bridge"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Arches"
+        },
+        {
+          "area": "Mid",
+          "name": "Wood Doors"
+        },
+        {
+          "area": "Mid",
+          "name": "Pillar"
+        },
+        {
+          "area": "Mid",
+          "name": "Top"
+        },
+        {
+          "area": "Mid",
+          "name": "Nest"
+        },
+        {
+          "area": "B",
+          "name": "Window"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "B",
+          "name": "Elbow"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "B",
+          "name": "Tunnel"
+        },
+        {
+          "area": "A",
+          "name": "Ramp"
+        },
+        {
+          "area": "B",
+          "name": "Back"
+        },
+        {
+          "area": "B",
+          "name": "Wall"
+        },
+        {
+          "area": "Mid",
+          "name": "Cannon"
+        },
+        {
+          "area": "Mid",
+          "name": "Bottom"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Shop"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Pyramids"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        }
+      ]
+    },
+    {
+      "id": "2bee0dc9-4ffe-519b-1cbd-7fbe763a6047",
+      "name": "Haven",
+      "label": "ヘイヴン",
+      "slug": "haven",
+      "tacticalDescription": "A/B/C Sites",
+      "sites": [
+        "A",
+        "B",
+        "C"
+      ],
+      "icon": "assets/valorant/maps/haven/icon.png",
+      "splash": "assets/valorant/maps/haven/splash.png",
+      "aliases": [
+        "haven",
+        "ヘイヴン"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Garden"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "A",
+          "name": "Long"
+        },
+        {
+          "area": "A",
+          "name": "Sewer"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "B",
+          "name": "Back"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "C",
+          "name": "Link"
+        },
+        {
+          "area": "C",
+          "name": "Lobby"
+        },
+        {
+          "area": "C",
+          "name": "Long"
+        },
+        {
+          "area": "C",
+          "name": "Garage"
+        },
+        {
+          "area": "C",
+          "name": "Window"
+        },
+        {
+          "area": "C",
+          "name": "Site"
+        },
+        {
+          "area": "C",
+          "name": "Cubby"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Mid",
+          "name": "Doors"
+        },
+        {
+          "area": "Mid",
+          "name": "Courtyard"
+        },
+        {
+          "area": "Mid",
+          "name": "Window"
+        },
+        {
+          "area": "A",
+          "name": "Tower"
+        }
+      ]
+    },
+    {
+      "id": "2fe4ed3a-450a-948b-6d6b-e89a78e680a9",
+      "name": "Lotus",
+      "label": "ロータス",
+      "slug": "lotus",
+      "tacticalDescription": "A/B/C Sites",
+      "sites": [
+        "A",
+        "B",
+        "C"
+      ],
+      "icon": "assets/valorant/maps/lotus/icon.png",
+      "splash": "assets/valorant/maps/lotus/splash.png",
+      "aliases": [
+        "lotus",
+        "ロータス",
+        "ロタス"
+      ],
+      "callouts": [
+        {
+          "area": "A",
+          "name": "Top"
+        },
+        {
+          "area": "A",
+          "name": "Drop"
+        },
+        {
+          "area": "A",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Hut"
+        },
+        {
+          "area": "A",
+          "name": "Tree"
+        },
+        {
+          "area": "A",
+          "name": "Door"
+        },
+        {
+          "area": "A",
+          "name": "Main"
+        },
+        {
+          "area": "A",
+          "name": "Rubble"
+        },
+        {
+          "area": "A",
+          "name": "Root"
+        },
+        {
+          "area": "A",
+          "name": "Lobby"
+        },
+        {
+          "area": "C",
+          "name": "Lobby"
+        },
+        {
+          "area": "B",
+          "name": "Pillars"
+        },
+        {
+          "area": "B",
+          "name": "Main"
+        },
+        {
+          "area": "C",
+          "name": "Door"
+        },
+        {
+          "area": "B",
+          "name": "Site"
+        },
+        {
+          "area": "A",
+          "name": "Link"
+        },
+        {
+          "area": "B",
+          "name": "Upper"
+        },
+        {
+          "area": "C",
+          "name": "Waterfall"
+        },
+        {
+          "area": "C",
+          "name": "Link"
+        },
+        {
+          "area": "A",
+          "name": "Stairs"
+        },
+        {
+          "area": "C",
+          "name": "Mound"
+        },
+        {
+          "area": "C",
+          "name": "Main"
+        },
+        {
+          "area": "C",
+          "name": "Bend"
+        },
+        {
+          "area": "C",
+          "name": "Site"
+        },
+        {
+          "area": "C",
+          "name": "Hall"
+        },
+        {
+          "area": "C",
+          "name": "Gravel"
+        },
+        {
+          "area": "Defender Side",
+          "name": "Spawn"
+        },
+        {
+          "area": "Attacker Side",
+          "name": "Spawn"
+        }
+      ]
+    }
+  ],
+  "sides": [
+    {
+      "id": "attack",
+      "label": "攻め",
+      "aliases": [
+        "攻め",
+        "アタック",
+        "atk",
+        "attack"
+      ]
+    },
+    {
+      "id": "defense",
+      "label": "守り",
+      "aliases": [
+        "守り",
+        "防衛",
+        "def",
+        "defense"
+      ]
+    },
+    {
+      "id": "both",
+      "label": "共通",
+      "aliases": [
+        "共通",
+        "both"
+      ]
+    }
+  ],
+  "purposes": [
+    "索敵",
+    "空爆",
+    "解除阻止",
+    "設置阻止",
+    "カウンター",
+    "ガジェット破壊",
+    "リテイク",
+    "セットアップ",
+    "ワンウェイ",
+    "ラッシュ止め"
+  ]
+}
